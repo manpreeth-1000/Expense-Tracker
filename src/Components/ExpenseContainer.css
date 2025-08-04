@@ -1,0 +1,39 @@
+
+.expense-name {
+  width: 50%;
+}
+
+.expense-name-amount-container {
+  display: flex;
+  margin-bottom: 38px;
+}
+
+.input-box{
+  width: 90%;
+  height: 45%;
+  border: 2px solid black;
+  border-radius: 10px;
+  font-size: large;
+  padding-left: 9px;
+}
+
+.select-style {
+  width: 96.5%;
+  height: 38px;
+  border: 2px solid black;
+  border-radius: 10px;
+  font-size: large;
+  padding-left: 4px;
+}
+
+.button{
+  background-color: black;
+  color: white;
+  height: 35px;
+  margin-top: 12px;
+  border: 0;
+  border-radius: 10px;
+  font-size: 15px;
+  padding: 0 13px 0 13px;
+  cursor: pointer;
+}
